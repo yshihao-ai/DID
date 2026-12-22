@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+*.egg-info/
+
+# Env
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Training / inference artifacts
+/llm_config/did/train_args.json
+/llm_config/did/training_args.bin
+/llm_config/did/note_config.json
+/weights/
+output/
+runs/
+checkpoints/
+*.ckpt
+*.bin.tmp
+
+# MIDI / audio / visualization artifacts
+*.mid
+*.midi
+*.wav
+*.mp3
+*.png
+!/docs/did-architecture.png
+*.zip
+
+# Keep the release archive and splits. Ignore extracted and generated data.
+/dataset/**
+!/dataset/**/
+!/dataset/**/.gitkeep
+!/dataset/README.md
+!/dataset/POP909-LICENSE.txt
+!/dataset/DID-MIDI.zip
+!/dataset/DID-MIDI.zip.sha256
+!/dataset/metadata/Pop1k7_metadata.json
+!/dataset/metadata/Pop909_metadata.json
+!/dataset/metadata/Pop909_irregular_tunes.json
