@@ -3,7 +3,7 @@
 conda create -n did python=3.11 -y
 conda activate did
 
-## 安装torch（>2.0）
+## torch（>2.0）
 
 
 pip install -r requirements.txt
